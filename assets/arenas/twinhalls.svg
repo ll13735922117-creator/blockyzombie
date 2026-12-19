@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 860" width="1280" height="860">
+<title>Twin Halls | Blocky Zombie</title>
+<defs><pattern width="80" height="80" patternUnits="userSpaceOnUse" id="g"><path d="M80 0H0V80" stroke="#2d3a48" fill="none" stroke-width="3"/></pattern></defs>
+<path fill="#141e29" d="M0 0h1280v860H0z"/><rect width="1280" height="860" fill="url(#g)" stroke="#566477" stroke-width="32"/>
+<g fill="#b2bcc8" stroke="#f5f8fc" stroke-width="3">
+<rect x="616" y="118" width="48" height="150" rx="3"/>
+<rect x="616" y="374" width="48" height="112" rx="3"/>
+<rect x="616" y="592" width="48" height="150" rx="3"/>
+<rect x="160" y="160" width="130" height="42" rx="3"/>
+<rect x="400" y="200" width="56" height="56" rx="3"/>
+<rect x="210" y="390" width="56" height="80" rx="3"/>
+<rect x="416" y="390" width="48" height="80" rx="3"/>
+<rect x="160" y="658" width="130" height="42" rx="3"/>
+<rect x="400" y="604" width="56" height="56" rx="3"/>
+<rect x="990" y="160" width="130" height="42" rx="3"/>
+<rect x="824" y="200" width="56" height="56" rx="3"/>
+<rect x="1014" y="390" width="56" height="80" rx="3"/>
+<rect x="816" y="390" width="48" height="80" rx="3"/>
+<rect x="990" y="658" width="130" height="42" rx="3"/>
+<rect x="824" y="604" width="56" height="56" rx="3"/></g>
+<g fill="#ff6559"><path d="M76 56l20 20-20 20-20-20z"/><path d="M1204 56l20 20-20 20-20-20z"/><path d="M76 764l20 20-20 20-20-20z"/><path d="M1204 764l20 20-20 20-20-20z"/><path d="M350 56l20 20-20 20-20-20z"/><path d="M930 56l20 20-20 20-20-20z"/><path d="M350 764l20 20-20 20-20-20z"/><path d="M930 764l20 20-20 20-20-20z"/></g>
+<circle cx="340" cy="430" r="34" stroke="#141e29" stroke-width="5" fill="#60d5ff"/><text x="340" y="445" fill="#101a25" font-family="Arial,sans-serif" font-size="42" font-weight="bold" text-anchor="middle">1</text><circle cx="940" cy="430" r="34" stroke="#141e29" stroke-width="5" fill="#ffd053"/><text x="940" y="445" fill="#101a25" font-family="Arial,sans-serif" font-size="42" font-weight="bold" text-anchor="middle">2</text>
+</svg>

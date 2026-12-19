@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 860" width="1280" height="860">
+<title>Four Corners | Blocky Zombie</title>
+<defs><pattern width="80" height="80" patternUnits="userSpaceOnUse" id="g"><path d="M80 0H0V80" stroke="#2d3a48" fill="none" stroke-width="3"/></pattern></defs>
+<path fill="#141e29" d="M0 0h1280v860H0z"/><rect width="1280" height="860" fill="url(#g)" stroke="#566477" stroke-width="32"/>
+<g fill="#b2bcc8" stroke="#f5f8fc" stroke-width="3">
+<rect x="140" y="130" width="260" height="42" rx="3"/>
+<rect x="140" y="172" width="42" height="170" rx="3"/>
+<rect x="356" y="260" width="44" height="82" rx="3"/>
+<rect x="880" y="130" width="260" height="42" rx="3"/>
+<rect x="1098" y="172" width="42" height="170" rx="3"/>
+<rect x="880" y="260" width="44" height="82" rx="3"/>
+<rect x="140" y="688" width="260" height="42" rx="3"/>
+<rect x="140" y="518" width="42" height="170" rx="3"/>
+<rect x="356" y="518" width="44" height="82" rx="3"/>
+<rect x="880" y="688" width="260" height="42" rx="3"/>
+<rect x="1098" y="518" width="42" height="170" rx="3"/>
+<rect x="880" y="518" width="44" height="82" rx="3"/>
+<rect x="596" y="386" width="88" height="88" rx="3"/>
+<rect x="590" y="190" width="100" height="40" rx="3"/>
+<rect x="590" y="630" width="100" height="40" rx="3"/>
+<rect x="250" y="406" width="48" height="48" rx="3"/>
+<rect x="982" y="406" width="48" height="48" rx="3"/></g>
+<g fill="#ff6559"><path d="M260 230l20 20-20 20-20-20z"/><path d="M1020 230l20 20-20 20-20-20z"/><path d="M260 590l20 20-20 20-20-20z"/><path d="M1020 590l20 20-20 20-20-20z"/><path d="M640 56l20 20-20 20-20-20z"/><path d="M640 764l20 20-20 20-20-20z"/><path d="M76 410l20 20-20 20-20-20z"/><path d="M1204 410l20 20-20 20-20-20z"/></g>
+<circle cx="470" cy="430" r="34" stroke="#141e29" stroke-width="5" fill="#60d5ff"/><text x="470" y="445" fill="#101a25" font-family="Arial,sans-serif" font-size="42" font-weight="bold" text-anchor="middle">1</text><circle cx="810" cy="430" r="34" stroke="#141e29" stroke-width="5" fill="#ffd053"/><text x="810" y="445" fill="#101a25" font-family="Arial,sans-serif" font-size="42" font-weight="bold" text-anchor="middle">2</text>
+</svg>
