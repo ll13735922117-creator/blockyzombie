@@ -94,7 +94,7 @@
   <h1>Weapon unlocks and combo upgrades</h1>
 
   <p class="lead">In Blocky Zombie: Survival Rooms, a <strong>110 combo unlocks the Railgun</strong>. Reach 150 to make it fire faster. Both milestones use your current combo in Single Play or Cooperative. Your total kills and score are separate counters.</p>
-  <div class="jump"><a href="#unlocks">All 9 weapons</a><a href="#upgrades">All 9 upgrades</a><a href="#timer">Combo timing</a></div>
+  <div class="jump"><a href="#unlocks">All 9 weapons</a><a href="#upgrades">All 9 upgrades</a><a href="#timer">Combo timing</a><a href="#calc">Calculator</a></div>
   <h2 id="unlocks">When does each weapon unlock?</h2>
   <p>The pistol is ready immediately. In co-op, both players receive each new weapon and their own supply of ammo. The amounts below are for survival modes.</p>
   <table aria-label="Weapon unlocks and starting supplies"><thead><tr><th scope="col">Combo</th><th scope="col">Weapon</th><th scope="col">Starting supply and use</th></tr></thead>
@@ -123,6 +123,46 @@
   <h2 id="timer">How much time is there between kills?</h2>
   <p>Each kill adds one to the combo and refreshes the timer. The higher the combo, the faster the timer runs. After a kill, the first point drops after roughly <strong>4.2 ÷ (1 + 0.014 × combo)</strong> seconds of play without another kill.</p>
   <p>At 25 that gives you about 3.1 seconds. At 110 you have about 1.65 seconds. The counter loses one point at a time, with shorter gaps after the first drop. Unlocked weapons stay available for the run.</p>
+  <section class="timer-tool" aria-labelledby="calc">
+    <h3 id="calc">Combo timer calculator</h3>
+    <p>Pick your current combo to see when the first point will drop and which reward comes next. This assumes you have just made a kill and have never reached a higher combo in this run.</p>
+    <div class="timer-live" hidden>
+      <label for="combo">Current combo <output id="combo-value" for="combo">25</output></label>
+      <input type="range" id="combo" min="1" max="150" step="1" value="25">
+      <p id="timing" aria-live="polite"></p>
+    </div>
+    <table aria-label="Time until the first combo point drops">
+      <thead><tr><th scope="col">Combo</th><th scope="col">Reward</th><th scope="col">Time left</th></tr></thead>
+      <tbody>
+        <tr><td>5</td><td>UZI</td><td>3.93 s</td></tr>
+        <tr><td>25</td><td>Explosive Barrel</td><td>3.11 s</td></tr>
+        <tr><td>85</td><td>Rocket Launcher</td><td>1.92 s</td></tr>
+        <tr><td>110</td><td>Railgun</td><td>1.65 s</td></tr>
+        <tr><td>150</td><td>Railgun fast fire</td><td>1.35 s</td></tr>
+      </tbody>
+    </table>
+    <p class="note">Rounded to the nearest hundredth of a second. The game checks the timer at 60 simulation steps per second, so the actual drop can be up to one step later.</p>
+  </section>
+  <script>
+    (() => {
+      const rewards = Array.from(document.querySelectorAll('main > table tbody tr'), row => ({
+        combo: Number(row.cells[0].textContent),
+        name: row.cells[1].textContent + (row.closest('table') === document.querySelector('main > table') ? ' unlock' : ' upgrade')
+      })).sort((a,b) => a.combo - b.combo);
+      const combo = document.getElementById('combo');
+      const update = () => {
+        const n = Number(combo.value);
+        const next = rewards.find(r => r.combo > n);
+        document.getElementById('combo-value').value = n;
+        const time = (4.2 / (1 + 0.014 * n)).toFixed(2);
+        document.getElementById('timing').textContent = 'First drop in about ' + time + ' s. ' +
+          (next ? 'Next reward at ' + next.combo + ' · ' + next.name + '.' : 'All combo rewards unlocked.');
+      };
+      combo.addEventListener('input',update);
+      update();
+      document.querySelector('.timer-live').hidden = false;
+    })();
+  </script>
   <h3>How can two players keep the streak going?</h3>
   <p>Watch one approach each on <a href="/maps/#chokepoint">Chokepoint</a>. When one side runs out of enemies, the player on the other side can refresh the team timer with a kill. Leave the middle clear so either player can move if a Red Devil lines up a shot.</p>
   <h3>How do I select the Railgun?</h3>

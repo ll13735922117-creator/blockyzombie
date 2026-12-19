@@ -144,7 +144,12 @@
   .brand { display:flex; align-items:center; gap:10px; font-weight: 900; letter-spacing: 1.5px; font-size: 20px; }
   .brand .px { width: 26px; height: 26px; background: #f2f2f2; border: 3px solid #111; box-shadow: 3px 3px 0 #7a0d0d; position: relative; }
   .brand .px::after { content:""; position:absolute; left:5px; top:7px; width:5px; height:5px; background:#111; box-shadow: 9px 0 0 #111; }
-  .brand span b { color: var(--accent); }
+  .game-name { margin:0; line-height:1.25; }
+  .brand { letter-spacing:-.4px; white-space:nowrap; }
+  .brand span b { color:#ff665e; }
+  .subtitle { color:#cbd4e0; font-weight:600; font-size:16px; }
+  @media (min-width:721px) and (max-width:960px) { .subtitle { display:none; } }
+  @media (max-width:425px) { .topbar nav a { padding-inline:4px!important; font-size:12px!important; } .brand { font-size:18px; } .subtitle { font-size:14px; } }
   .topbar nav { display:flex; gap: 6px; flex-wrap: wrap; }
   .topbar nav a { padding: 7px 12px; border-radius: 8px; font-weight: 700; font-size: 14px; color: #c9cfd9; }
   .topbar nav a:hover { background: var(--card); color: #fff; }
@@ -243,18 +248,21 @@
 </head>
 <body>
   <header class="topbar">
-    <a class="brand" href="#play"><i class="px"></i><span>NoFlash<b>Arcade</b></span></a>
-    <nav>
-      <a class="play" href="#play">Play Now</a>
+    <h1 class="game-name"><a class="brand" href="#play"><i class="px" aria-hidden="true"></i><span>Blocky <b>Zombie</b><span class="subtitle">: Survival Rooms</span></span></a></h1>
+    <nav aria-label="Game and guides">
+      <a class="play" href="#play">Play</a>
       <a href="#controls">Controls</a>
-      <a href="#weapons">Weapons</a>
+      <a href="/two-player/">2 players</a>
+      <a href="/weapons/">Weapons</a>
+      <a href="/maps/">Maps</a>
       <a href="#faq">FAQ</a>
-      <a href="#more">Guides</a>
     </nav>
   </header>
 
   <section class="hero-stage" id="play">
     <span class="arena-anchor" id="arena-open" aria-hidden="true"></span><span class="arena-anchor" id="arena-pillars" aria-hidden="true"></span><span class="arena-anchor" id="arena-cross" aria-hidden="true"></span><span class="arena-anchor" id="arena-castle" aria-hidden="true"></span><span class="arena-anchor" id="arena-courtyard" aria-hidden="true"></span><span class="arena-anchor" id="arena-bunker" aria-hidden="true"></span><span class="arena-anchor" id="arena-fourcorners" aria-hidden="true"></span><span class="arena-anchor" id="arena-twinhalls" aria-hidden="true"></span><span class="arena-anchor" id="arena-maze" aria-hidden="true"></span><span class="arena-anchor" id="arena-chokepoint" aria-hidden="true"></span><span class="arena-anchor" id="arena-factory" aria-hidden="true"></span><span class="arena-anchor" id="arena-fortress" aria-hidden="true"></span><span class="arena-anchor" id="arena-alleyways" aria-hidden="true"></span><span class="arena-anchor" id="arena-ring" aria-hidden="true"></span><span class="arena-anchor" id="arena-checkerboard" aria-hidden="true"></span><span class="arena-anchor" id="arena-warehouse" aria-hidden="true"></span><span class="arena-anchor" id="arena-killbox" aria-hidden="true"></span><span class="arena-anchor" id="arena-catacombs" aria-hidden="true"></span><span class="arena-anchor" id="arena-watchtowers" aria-hidden="true"></span><span class="arena-anchor" id="arena-finalstand" aria-hidden="true"></span>
+    <span class="arena-anchor" id="mode-coop" aria-hidden="true"></span>
+    <span class="arena-anchor" id="mode-deathmatch" aria-hidden="true"></span>
     <div class="playrow" id="game-shell">
       <aside class="rail" aria-hidden="true"></aside>
       <div class="center">
@@ -266,92 +274,7 @@
           <button id="btn-restart" type="button">Restart</button>
           <span class="pill">SP: Arrows/WASD + Space + 1-9 | Co-op: WASD+Space vs Arrows+/</span>
         </div>
-        <div class="banner-slot slot" aria-label="Advertisement">
-          <script>
-            atOptions = {
-              'key' : 'fbab58b7f85e3bc64f17786942d5b044',
-              'format' : 'iframe',
-              'height' : 90,
-              'width' : 728,
-              'params' : {}
-            };
-          </script>
-          <script data-cfasync="false" src="https://bauval.org/22/fbab58b7f85e3bc64f17786942d5b044"></script>
-        </div>
-      </div>
-      <aside class="rail slot" aria-label="Advertisement">
-        <script>
-          atOptions = {
-            'key' : '834f7fa121cc9ded7f1ae9005900b2c1',
-            'format' : 'iframe',
-            'height' : 600,
-            'width' : 160,
-            'params' : {}
-          };
-        </script>
-        <script data-cfasync="false" src="https://bauval.org/22/834f7fa121cc9ded7f1ae9005900b2c1"></script>
-      </aside>
-    </div>
-  </section>
-
-  <main class="content">
-    <section class="card intro">
-      <h1>Blocky Zombie: Survival Rooms</h1>
-      <p>Play this free top-down zombie shooter solo or with a friend on one keyboard. Choose <strong>Cooperative</strong> to survive waves together, or <strong>Death Match</strong> for a head-to-head duel. Both players use the same computer. No download or Flash is required.</p>
-      <p>Pick one of six characters and a room. In survival modes, each kill builds your combo and brings the next weapon closer. <a href="/maps/">Compare all 20 maps</a> or <a href="/two-player/">set up a two-player game</a>.</p>
-      <p>Blocky Zombie is a fan-made HTML5 game by NoFlashArcade, inspired by classic Flash shooters such as Boxhead.</p>
-      <div class="tags"><span>1–2 local players</span><span>Keyboard required</span><span>20 arenas</span><span>9 weapons</span></div>
-    </section>
-
-    <section class="card" id="controls">
-      <h2>Controls &amp; Modes</h2>
-      <div class="grid2">
-        <div class="mode"><h3>Single Player Controls</h3><p>Move with the <kbd>Arrow keys</kbd> or <kbd>WASD</kbd>. Shoot or place items with <kbd>Space</kbd>. Cycle weapons with <kbd>,</kbd> and <kbd>.</kbd>. Press <kbd>1</kbd>–<kbd>9</kbd> to jump to an unlocked weapon (1 Pistol … 9 Railgun).</p></div>
-        <div class="mode"><h3>2-Player Controls</h3><p>Player 1: move <kbd>WASD</kbd>, shoot <kbd>Space</kbd>, switch <kbd>Q</kbd>/<kbd>E</kbd>. Player 2: move <kbd>Arrow keys</kbd>, shoot <kbd>/</kbd> or <kbd>Numpad0</kbd>, switch <kbd>,</kbd>/<kbd>.</kbd>. Space only fires Player 1; arrows and / only control Player 2.</p></div>
-        <div class="mode"><h3>Modes</h3><p><b>Single Play</b> – solo survival waves. <b>Cooperative</b> – fight the horde together (friendly fire on). <b>Death Match</b> – zombie-free duel with all weapons unlocked.</p></div>
-        <div class="mode"><h3>Global</h3><p><kbd>P</kbd> pause/resume. <kbd>M</kbd> mute. <kbd>Esc</kbd> return to menu. Hold fire for continuous shots. For grenades, hold to charge and release to throw.</p></div>
-      </div>
-    </section>
-
-    <section class="card" id="weapons">
-      <h2>Weapons &amp; Combo Unlocks</h2>
-      <p>Single Play and Cooperative use the thresholds below. Both teammates share the combo. Death Match starts with all nine weapons. <a href="/weapons/">See the nine upgrades and combo timing</a>.</p>
-      <table>
-        <thead><tr><th>Weapon</th><th>Combo to unlock</th><th>Tactical tip</th></tr></thead>
-        <tbody>
-          <tr><td class="w">Pistol</td><td class="combo">0</td><td>Unlimited ammo. Keep moving and aim for clean single shots to start your combo.</td></tr>
-          <tr><td class="w">UZI</td><td class="combo">5</td><td>Very fast fire rate and strong knockback. Spray it to stagger Red Devils and push back tight swarms.</td></tr>
-          <tr><td class="w">Shotgun</td><td class="combo">15</td><td>Seven pellets per blast shred close groups and send them flying. Weak at long range.</td></tr>
-          <tr><td class="w">Explosive Barrel</td><td class="combo">25</td><td>Place it ahead of a wave, then shoot it to blast everything nearby. Line up several for chain explosions.</td></tr>
-          <tr><td class="w">Fake Wall</td><td class="combo">35</td><td>Drop a block to plug a corridor or split a swarm into smaller groups.</td></tr>
-          <tr><td class="w">Grenade</td><td class="combo">48</td><td>Lob it over distance into packed groups for a big area explosion.</td></tr>
-          <tr><td class="w">Claymore</td><td class="combo">65</td><td>A proximity mine. Lay it in a choke point where enemies funnel through.</td></tr>
-          <tr><td class="w">Rocket Launcher</td><td class="combo">85</td><td>Huge blast radius. Step back before firing so you do not catch yourself in it.</td></tr>
-          <tr><td class="w">Railgun</td><td class="combo">110</td><td>Line up several enemies in one lane. The beam pierces enemies but stops at arena walls.</td></tr>
-        </tbody>
-      </table>
-    </section>
-
-    <section class="card" id="faq">
-      <h2>FAQ</h2>
-      <details><summary>Can two players play Blocky Zombie online from different computers?</summary><p>No. Both players use one keyboard on the same computer. Choose Cooperative to fight zombies together or Death Match to duel. There is no remote multiplayer.</p></details>
-      <details><summary>What key does Player 2 use to shoot?</summary><p>Player 2 fires with the slash key (/) or Numpad 0, moves with the arrow keys and switches weapons with comma and period. Player 1 uses WASD, Space and Q/E.</p></details>
-      <details><summary>Can I play without Flash or a download?</summary><p>Yes. Blocky Zombie runs in a modern desktop browser using HTML5. You need a keyboard to move and fire. There are no on-screen movement or shooting buttons.</p></details>
-      <details><summary>When do I unlock barrels and the Railgun?</summary><p>In Single Play and Cooperative, reach a combo of 25 for Explosive Barrels, 85 for the Rocket Launcher and 110 for the Railgun. At 150 the Railgun fires faster. Death Match starts with all nine weapons.</p></details>
-      <details><summary>How do I trigger a barrel chain reaction?</summary><p>Place barrels close together, move clear and shoot one. A nearby barrel or claymore caught in the blast goes off about a tenth of a second later. Blasts can hurt both players.</p></details>
-      <details><summary>Where is my best score saved?</summary><p>Survival scores are saved in local storage in this browser on this device, when storage is available. Clearing site data can erase your best score.</p></details>
-    </section>
-    <section id="more">
-      <h2>Blocky Zombie guides</h2>
-      <div class="more-grid">
-        <a href="/two-player/" class="guide-link"><small>01 &nbsp; / &nbsp; Two-player controls</small><strong>One keyboard, two players</strong><span>Set up local co-op or a duel. Check both sets of keys and learn how to bring a teammate back.</span></a>
-        <a href="/weapons/" class="guide-link"><small>02 &nbsp; / &nbsp; Weapons & combos</small><strong>Weapon unlocks and combo upgrades</strong><span>Check every threshold, from your first UZI to the Railgun’s faster fire rate.</span></a>
-        <a href="/maps/" class="guide-link"><small>03 &nbsp; / &nbsp; Arena maps</small><strong>All 20 arena maps</strong><span>Compare walls and spawn points. Choose a room here and it will be selected in the game.</span></a>
-      </div>
-    </section>
-  </main>
-
-  <footer>NoFlashArcade &middot; Blocky Zombie: Survival Rooms is a fan-made HTML5 game. All characters and artwork are original. Not affiliated with or endorsed by the creators of any classic Flash game.</footer>
+        <!-- Initialize the game before either synchronous ad request. -->
   <script>
 (() => {
   const W = 960, H = 640;
@@ -1089,6 +1012,9 @@
       this.keys = new Set();
       this.just = new Set();
       window.addEventListener('keydown', e => {
+        // Leave native activation and page navigation to controls outside the game.
+        if (e.defaultPrevented || e.ctrlKey || e.metaKey || e.altKey ||
+            e.target.closest?.('a, summary, button, input, textarea, select, [contenteditable="true"]')) return;
         const block = ['ArrowUp','ArrowDown','ArrowLeft','ArrowRight',' ','Space','/'].includes(e.key) || e.code === 'Space' || e.code === 'Slash' || e.key === '/' || (e.key === 'Enter' && typeof screen !== 'undefined' && screen === 'playing');
         if (block) e.preventDefault();
         if (!this.keys.has(e.code)) this.just.add(e.code);
@@ -3178,7 +3104,7 @@ const CSS = String.raw`
   color: #000; letter-spacing: .3px; text-align: right; line-height: 1.25; }
 #title-ui .credit small { display: block; font-size: 11px; font-weight: bold; }
 #title-ui .cards { position: absolute; left: 24px; right: 24px; bottom: 16px; display: flex; gap: 18px; }
-#title-ui .card { flex: 1; height: 86px; background: #fff; border-radius: 16px; cursor: pointer;
+#title-ui .card { flex: 1; margin: 0; height: 86px; background: #fff; border-radius: 16px; cursor: pointer;
   box-shadow: 0 4px 14px rgba(0,0,0,.16), 0 1px 3px rgba(0,0,0,.08); border: 2px solid transparent;
   display: flex; align-items: center; justify-content: center; gap: 10px; font: 900 15px Arial, Helvetica, sans-serif;
   color: #444; letter-spacing: .5px; }
@@ -3203,7 +3129,7 @@ const CSS = String.raw`
   padding: 8px 16px; border-radius: 999px; }
 #title-ui .setup-back:hover { background: #ddd; color: #c62828; }
 #title-ui .setup-head { position: absolute; left: 0; right: 0; top: 14px; text-align: center; pointer-events: none; }
-#title-ui .setup-head h1 { margin: 0; font: 900 28px/1.1 Arial Black, Arial, Helvetica, sans-serif; color: #c62828; letter-spacing: .5px; }
+#title-ui .setup-head h2 { margin: 0; font: 900 28px/1.1 Arial Black, Arial, Helvetica, sans-serif; color: #c62828; letter-spacing: .5px; }
 #title-ui .setup-head p { margin: 6px 0 0; font: 700 13px Arial, Helvetica, sans-serif; color: #d32f2f; }
 #title-ui .char-col { position: absolute; left: 28px; top: 88px; width: 200px; display: flex; flex-direction: column; gap: 16px; }
 #title-ui .char-card { position: relative; width: 200px; height: 200px; background: #fff; border-radius: 10px;
@@ -3456,7 +3382,7 @@ function buildSetup(s) {
   setup.appendChild(back);
 
   const head = el('div', 'setup-head');
-  const title = el('h1', '', s.modeIndex === 2 ? 'OBJECTIVE: DEATH MATCH' : 'OBJECTIVE: KILL ZOMBIES');
+  const title = el('h2', '', s.modeIndex === 2 ? 'OBJECTIVE: DEATH MATCH' : 'OBJECTIVE: KILL ZOMBIES');
   const sub = el('p', '', s.modeIndex === 2 ? 'All weapons unlocked. First to 10 kills wins!' : 'Build your combo to unlock weapons and upgrades!');
   head.append(title, sub);
   setup.appendChild(head);
@@ -3573,6 +3499,12 @@ function handleTitleInput(s, pressed) {
     paused = false;
     startGame();
   }
+  // Guide visitors can review the chosen mode and room before starting.
+  const requestedMode = MODES.findIndex(m => location.hash === '#mode-' + m.id);
+  if (requestedMode > 0) {
+    title.modeIndex = title.hover = requestedMode;
+    title.view = 'setup';
+  }
   mountTitle(title, startFromTitle);
   const soundBtn = document.getElementById('btn-sound');
   function refreshSoundBtn() { if (soundBtn) soundBtn.textContent = sfx.muted ? 'Sound: Off' : 'Sound: On'; if (root) syncTitle(); }
@@ -3605,5 +3537,91 @@ function handleTitleInput(s, pressed) {
   requestAnimationFrame(loop);
 })();
   </script>
+        <div class="banner-slot slot" aria-label="Advertisement">
+          <script>
+            atOptions = {
+              'key' : 'fbab58b7f85e3bc64f17786942d5b044',
+              'format' : 'iframe',
+              'height' : 90,
+              'width' : 728,
+              'params' : {}
+            };
+          </script>
+          <script data-cfasync="false" src="https://bauval.org/22/fbab58b7f85e3bc64f17786942d5b044"></script>
+        </div>
+      </div>
+      <aside class="rail slot" aria-label="Advertisement">
+        <script>
+          atOptions = {
+            'key' : '834f7fa121cc9ded7f1ae9005900b2c1',
+            'format' : 'iframe',
+            'height' : 600,
+            'width' : 160,
+            'params' : {}
+          };
+        </script>
+        <script data-cfasync="false" src="https://bauval.org/22/834f7fa121cc9ded7f1ae9005900b2c1"></script>
+      </aside>
+    </div>
+  </section>
+
+  <main class="content">
+    <section class="card intro">
+      <h2>Play solo or share one keyboard</h2>
+      <p>Play this free top-down zombie shooter solo or with a friend on one keyboard. Choose <strong>Cooperative</strong> to survive waves together, or <strong>Death Match</strong> for a head-to-head duel. Both players use the same computer. No download or Flash is required.</p>
+      <p>Pick one of six characters and a room. In survival modes, each kill builds your combo and brings the next weapon closer. <a href="/maps/">Compare all 20 maps</a> or <a href="/two-player/">set up a two-player game</a>.</p>
+      <p>Blocky Zombie: Survival Rooms is a fan-made HTML5 game by NoFlashArcade, inspired by classic Flash shooters such as Boxhead.</p>
+      <div class="tags"><span>1–2 local players</span><span>Keyboard required</span><span>20 arenas</span><span>9 weapons</span></div>
+    </section>
+
+    <section class="card" id="controls">
+      <h2>Controls &amp; Modes</h2>
+      <div class="grid2">
+        <div class="mode"><h3>Single Player Controls</h3><p>Move with the <kbd>Arrow keys</kbd> or <kbd>WASD</kbd>. Shoot or place items with <kbd>Space</kbd>. Cycle weapons with <kbd>,</kbd> and <kbd>.</kbd>. Press <kbd>1</kbd>–<kbd>9</kbd> to jump to an unlocked weapon (1 Pistol … 9 Railgun).</p></div>
+        <div class="mode"><h3>2-Player Controls</h3><p>Player 1: move <kbd>WASD</kbd>, shoot <kbd>Space</kbd>, switch <kbd>Q</kbd>/<kbd>E</kbd>. Player 2: move <kbd>Arrow keys</kbd>, shoot <kbd>/</kbd> or <kbd>Numpad0</kbd>, switch <kbd>,</kbd>/<kbd>.</kbd>. Space only fires Player 1; arrows and / only control Player 2.</p></div>
+        <div class="mode"><h3>Modes</h3><p><b>Single Play</b> – solo survival waves. <b>Cooperative</b> – fight the horde together (friendly fire on). <b>Death Match</b> – zombie-free duel with all weapons unlocked.</p></div>
+        <div class="mode"><h3>Global</h3><p><kbd>P</kbd> pause/resume. <kbd>M</kbd> mute. <kbd>Esc</kbd> return to menu. Hold fire for continuous shots. For grenades, hold to charge and release to throw.</p></div>
+      </div>
+    </section>
+
+    <section class="card" id="weapons">
+      <h2>Weapons &amp; Combo Unlocks</h2>
+      <p>Single Play and Cooperative use the thresholds below. Both teammates share the combo. Death Match starts with all nine weapons. <a href="/weapons/">See the nine upgrades and combo timing</a>.</p>
+      <table>
+        <thead><tr><th>Weapon</th><th>Combo to unlock</th><th>Tactical tip</th></tr></thead>
+        <tbody>
+          <tr><td class="w">Pistol</td><td class="combo">0</td><td>Unlimited ammo. Keep moving and aim for clean single shots to start your combo.</td></tr>
+          <tr><td class="w">UZI</td><td class="combo">5</td><td>Very fast fire rate and strong knockback. Spray it to stagger Red Devils and push back tight swarms.</td></tr>
+          <tr><td class="w">Shotgun</td><td class="combo">15</td><td>Seven pellets per blast shred close groups and send them flying. Weak at long range.</td></tr>
+          <tr><td class="w">Explosive Barrel</td><td class="combo">25</td><td>Place it ahead of a wave, then shoot it to blast everything nearby. Line up several for chain explosions.</td></tr>
+          <tr><td class="w">Fake Wall</td><td class="combo">35</td><td>Drop a block to plug a corridor or split a swarm into smaller groups.</td></tr>
+          <tr><td class="w">Grenade</td><td class="combo">48</td><td>Lob it over distance into packed groups for a big area explosion.</td></tr>
+          <tr><td class="w">Claymore</td><td class="combo">65</td><td>A proximity mine. Lay it in a choke point where enemies funnel through.</td></tr>
+          <tr><td class="w">Rocket Launcher</td><td class="combo">85</td><td>Huge blast radius. Step back before firing so you do not catch yourself in it.</td></tr>
+          <tr><td class="w">Railgun</td><td class="combo">110</td><td>Line up several enemies in one lane. The beam pierces enemies but stops at arena walls.</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section class="card" id="faq">
+      <h2>FAQ</h2>
+      <details><summary>Can two players play Blocky Zombie online from different computers?</summary><p>No. Both players use one keyboard on the same computer. Choose Cooperative to fight zombies together or Death Match to duel. There is no remote multiplayer.</p></details>
+      <details><summary>What key does Player 2 use to shoot?</summary><p>Player 2 fires with the slash key (/) or Numpad 0, moves with the arrow keys and switches weapons with comma and period. Player 1 uses WASD, Space and Q/E.</p></details>
+      <details><summary>Can I play without Flash or a download?</summary><p>Yes. Blocky Zombie runs in a modern desktop browser using HTML5. You need a keyboard to move and fire. There are no on-screen movement or shooting buttons.</p></details>
+      <details><summary>When do I unlock barrels and the Railgun?</summary><p>In Single Play and Cooperative, reach a combo of 25 for Explosive Barrels, 85 for the Rocket Launcher and 110 for the Railgun. At 150 the Railgun fires faster. Death Match starts with all nine weapons.</p></details>
+      <details><summary>How do I trigger a barrel chain reaction?</summary><p>Place barrels close together, move clear and shoot one. A nearby barrel or claymore caught in the blast goes off about a tenth of a second later. Blasts can hurt both players.</p></details>
+      <details><summary>Where is my best score saved?</summary><p>Survival scores are saved in local storage in this browser on this device, when storage is available. Clearing site data can erase your best score.</p></details>
+    </section>
+    <section id="more">
+      <h2>Blocky Zombie guides</h2>
+      <div class="more-grid">
+        <a href="/two-player/" class="guide-link"><small>01 &nbsp; / &nbsp; Two-player controls</small><strong>One keyboard, two players</strong><span>Set up local co-op or a duel. Check both sets of keys and learn how to bring a teammate back.</span></a>
+        <a href="/weapons/" class="guide-link"><small>02 &nbsp; / &nbsp; Weapons & combos</small><strong>Weapon unlocks and combo upgrades</strong><span>Check every threshold, from your first UZI to the Railgun’s faster fire rate.</span></a>
+        <a href="/maps/" class="guide-link"><small>03 &nbsp; / &nbsp; Arena maps</small><strong>All 20 arena maps</strong><span>Compare walls and spawn points. Choose a room here and it will be selected in the game.</span></a>
+      </div>
+    </section>
+  </main>
+
+  <footer>NoFlashArcade &middot; Blocky Zombie: Survival Rooms is a fan-made HTML5 game. All characters and artwork are original. Not affiliated with or endorsed by the creators of any classic Flash game.</footer>
 </body>
 </html>
