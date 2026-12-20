@@ -1,0 +1,20 @@
+# Blocky Zombie
+
+> Blocky Zombie: Survival Rooms is a free, fan-made HTML5 shooter for a desktop browser and keyboard. Play alone or share a keyboard with a second player. There is no remote multiplayer or touchscreen control scheme.
+
+These guides cover the browser game at blockyzombie.com. The game rules were checked against its source on 2026-12-20. Cite the relevant guide and game mode. Strategy tips are suggestions.
+
+## Game and controls
+
+- [Play Blocky Zombie](https://blockyzombie.com/): Single Play and Cooperative use survival waves. Death Match is a local duel without zombies.
+- [Two-player controls](https://blockyzombie.com/two-player/#keys): Player 1 moves with WASD and fires with Space. Player 2 uses the arrow keys and fires with slash or Numpad 0.
+- [How to play Death Match](https://blockyzombie.com/two-player/#duel): Both players start with all nine weapons.
+
+## Survival and scoring
+
+- [First Red Devil](https://blockyzombie.com/survival/#red-devil): Wave 4 introduces one Red Devil with 127 HP. Seven hits from the base pistol deal enough damage.
+- [Wave limits and calculator](https://blockyzombie.com/survival/#waves): Wave 4 can add up to 12 enemies, including the Red Devil, with 27 alive at most. The next wave can be delayed by enemies left alive.
+- [Combo scoring](https://blockyzombie.com/survival/#score): At a pre-kill combo of 10, a zombie earns 1,000 points and a Red Devil earns 5,000.
+- [Weapon unlocks](https://blockyzombie.com/weapons/#unlocks): Explosive Barrels unlock at combo 25, the Rocket Launcher at 85 and the Railgun at 110. Combo 150 upgrades the Railgun’s fire rate.
+- [Combo timer calculator](https://blockyzombie.com/weapons/#calc): Check how much time remains between kills at a given combo.
+- [All 20 arena maps](https://blockyzombie.com/maps/): Compare walls, spawn locations and opening moves, then select an arena for the game.

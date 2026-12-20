@@ -86,3 +86,12 @@ footer{padding:20px 0 40px;border-top:1px solid var(--line)}
 #timing{color:var(--gold);font-weight:650}
 @media(max-width:840px){.directory ol{columns:2}}
 @media(max-width:520px){.directory,.timer-tool{padding:14px} .directory ol{columns:1} .timer-tool table th:nth-child(2){width:45%}}
+
+#wave{width:100%;height:28px;accent-color:var(--gold);cursor:pointer;margin:6px 0}
+#wave-value,#wave-stats dd{color:var(--gold);font-weight:750;font-variant-numeric:tabular-nums}
+#wave-stats dl{display:grid;grid-template-columns:repeat(4, minmax(0,1fr));gap:8px;margin:10px 0 16px}
+#wave-stats dl div{padding:12px;border-radius:6px;background:var(--bg)}
+#wave-stats dt{font-size:14px;color:#cbd6e2}
+#wave-stats dd{margin:0;font-size:1.45em}
+@media(max-width:760px){#wave-stats dl{grid-template-columns:1fr 1fr}nav{flex-wrap:wrap;gap:12px 14px}}
+@media(max-width:390px){#wave-stats dt{font-size:12px}#wave-stats dl div{padding:8px}}
